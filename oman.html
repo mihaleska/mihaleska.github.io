@@ -1,0 +1,116 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="author" content="Miha Leskovšek" />
+    <meta name="description" content="Moje spletno mesto" />
+    <meta name="keywords" content="Miha, Leskovšek, Leska," />
+    <meta name="robots" content="index, follow" />
+    <title>Žiga Oman</title>
+    <link href="style.css" rel="stylesheet" type="text/css" />
+    <link href="aside.css" rel="stylesheet" type="text/css" />
+  </head>
+
+  <body>
+    <main>
+      <header>
+        <img
+          class="Navigacija"
+          src="images/triglav_ozadje_2.png"
+          alt="triglav"
+        />
+      </header>
+      <nav>
+        <ul>
+          <li><a href="index.html">O meni</a></li>
+          <li><a href="druzina.html">Družina</a></li>
+          <li><a href="prijatelji.html">Prijatelji</a></li>
+          <li><a href="hobiji.html">Hobiji</a></li>
+          <li><a href="potovanja.html">Potovanja</a></li>
+          <li><a href="kontakti.html">Kontakti</a></li>
+          <li><a href="galerija.html">Galerija</a></li>
+        </ul>
+      </nav>
+      <section>
+        <aside>
+          <ul>
+            <li><a href="oman.html">Žiga</a></li>
+            <li><a href="2b.html">2. B</a></li>
+            <li><a href="trzic.html">NK Tržič</a></li>
+            <li><a href="marija.html">Marija</a></li>
+          </ul>
+        </aside>
+        <article>
+          <h1>Žiga Oman</h1>
+          <p>
+            Z Žigom se poznava že od vrtca. Najbolj mi je všeč, da zna biti
+            smešen in da se mu lahko zaupa.
+          </p>
+          <p>
+            Nekajkrat sva šla na kolonijo v Piran za 10 dni, tu in tam greva na
+            Kriško goro.
+          </p>
+          <!--Galerija 5 slik-->
+          <div style="text-align: center">
+            <h2>Galerija</h2>
+          </div>
+          <div class="row">
+            <div class="column" style="width: 25%">
+              <img
+                src="images/oman_1.jpg"
+                alt="Žiga gleda"
+                style="width: 100%"
+                onClick="Funkcija1(this);"
+              />
+            </div>
+            <div class="column" style="width: 25%">
+              <img
+                src="images/oman_2.jpg"
+                alt="Žiga hodi"
+                style="width: 100%"
+                onClick="Funkcija1(this);"
+              />
+            </div>
+            <div class="column" style="width: 25%">
+              <img
+                src="images/oman_3.jpg"
+                alt="Žiga je močan"
+                style="width: 100%"
+                onClick="Funkcija1(this);"
+              />
+            </div>
+            <div class="column" style="width: 25%">
+              <img
+                src="images/oman_4.jpg"
+                alt="Žiga gleda gor"
+                style="width: 100%"
+                onClick="Funkcija1(this);"
+              />
+            </div>
+          </div>
+          <div class="container">
+            <span
+              onclick="this.parentElement.style.display = 'none'"
+              class="closebtn"
+              >&times;</span
+            >
+            <img id="expandedImg" style="width: 100%" alt="" />
+            <div id="imgtext"></div>
+          </div>
+          <script>
+            function Funkcija1(imgs) {
+              var expandImg = document.getElementById("expandedImg");
+              var imgText = document.getElementById("imgtext");
+              expandImg.src = imgs.src;
+              imgText.innerHTML = imgs.alt;
+              expandImg.parentElement.style.display = "block";
+            }
+          </script>
+        </article>
+      </section>
+    </main>
+    <footer>
+      <center>&copy; Miha Leskovšek | EGSŠ Radovljica</center>
+    </footer>
+  </body>
+</html>

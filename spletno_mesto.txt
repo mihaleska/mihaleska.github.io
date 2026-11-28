@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=Acme&family=Montserrat:ital,wght@0,400;0,700;1,400;1,700&family=Patrick+Hand&display=swap')
+
+----index.html----
+Pozdravljeni!
+Sem Miha Leskovšek, rojen 10. oktobra leta 2005 v Kranju. Celo življenje živim v Križah, vasi približno 2 km južno od Tržiča. 
+
+Pri treh ali štirih letih sem se prvič povzpel na Kriško goro, nanjo se vzpenjam še danes. Sem tudi dvakratni junak Kriške gore.
+
+Starši mi govorijo, da sem bil vedno nadarjen, pri dveh letih sem že bral tiskane črke in listal po knjigah s prometnimi pravili.
+Rekel bi, da sem dokaj splošno razgledan. 
+Knjig ne berem rad, rad gledam atlase. Imam tudi dobro mero zdrave kmečke pameti.
+Obiskujem drugi letnik EGSŠ v Radovljici, najraje imam predmet FOT, a le praktični del. 
+Letos ciljam na odličen uspeh, kljub temu, da na daljavo nisem bil vprašan ničesar, in da imam trenutno dva predmeta na trojki.
+
+Zanima me fotografija, saj živim zelo blizu gora, te so tudi moj glavni motiv.
+Visok sem 177 cm, tehtam pa nekje med 70 in 80 kg. V osnovni šoli nisem bil ravno športnik. 
+Pol leta sem treniral plavanje, nato dve leti košarko, potem pa na koncu osnovne šole dve leti še kegljanje.
+Proti koncu devetega razreda sem s prijatelji začel veliko več hoditi na nogometno igrišče in se tam poditi več ur. 
+Leži mi vloga branilca, saj se lahko dobro zagradim in nasprotniku preprečim preboj do žoge. 
+Že večkrat sem razmišljal, da bi začel nogomet trenirati, a do tega trenutka še ni prišlo.
+
+Ko me kdo vpraša, katero glasbo imam najraje, ne morem podati odgovora. 
+Podnevi poslušam veliko glasbenih zvrsti (narodno zabavne, rock, surf, country itd.).
+Ne maram morda le kakšnih ekstremno divjih kričanj, ter rapa. V tem se najbolj razlikujem od svojih vrstnikov. 
+Rap mi je prehiter, preveč nerazumljiv, če pa govori o denarju, seksu, klubih in podobnem, pa raje utišam radio, če je le mogoče.
+Proti večeru pa si vklopim melodije, da lažje zaspim, ali pa da globoko razmislim. To zelo rad delam. Razmišljam.
+
+
+----druzina.html----
+Družina je ena najpomembnejših, če ne celo najpomembnejša stvar v našem življenju. 
+Če si vsak dan vzamemo čas, da cenimo svoje ljubljene za vse, kar počnejo, nam pomaga, da se bolj povežemo kot družina.
+----tomaz.html----
+Moj oče
+Mojemu očetu je ime Tomaž. Rojen je bil 15.10.1969 v Celju. Star je 52 let.
+Veliko časa nameni službi, a se istočasno zna posvetiti drugim ljudem, ter stvarem kot so kuhanje kosil, 
+obešanje ter zlaganje perila, pogovarjanje, igranje Clash Royala, gledanje športa in druge klasične očetovske aktivnosti.
+Dostikrat greva skupaj na Kriško goro. Junak Kriške gore je bil že 6-krat.
+
+----andreja.html----
+Moja mati
+Moji materi je ime Andreja. Rojena je bila 29.4.1971 v Kranju. Stara je 50 let. 
+Je edina ženska pri hiši. Veliko dela. Če koga ni, ga zamenja pri delu s perilom, lika srajce, kuha, dela na vrtu, dela je pri hiši vedno dovolj.
+Podpira me pri čimerkoli, vedno mi stoji ob strani. Za to sem zelo hvaležen.
+
+----ziga.html-----
+Žiga je moj najstarejši brat. Rojen je bil 15.5.1997, star je 24 let. Je moj vzor v marsičem. 
+Zelo se rad pelje z motorjem, rad telovadi, rad živi zdravo.
+Ne živi več doma, trenutno s punco živita v svojem stanovanju.
+
+----janez.html----
+Janez je srednji med tremi brati. Rojen je 22.3.2001, star je 21 let. 
+V svoji mladosti je treniral nogomet. Treniral je 8 let pri klubu NK Triglav v Kranju.
+Kasneje je 4 leta treniral smučarske skoke. Trenirati je nehal, od takrat naprej večino časa preživi za računalnikom. 
+Kdaj in kdaj gre ven, začel je hoditi v fitnes.
+
+----nogomet.html----
+Nogomet igram ljubiteljsko, tu in tam se s prijatelji dobimo na igrišču. 
+Veliko mojih prijateljev trenira v Nogometnem klubu Tržič. Njihove tekme si ogledam vedno, če je le mogoče. 
+Vestno spremljam tudi Angleški nogomet. Že odkar pomnim, sem (in še kar) navijam za Chelsea Football Club. 
+Leta 2010 pa smo si z družino v živo ogledali tekmo Chelsea - Stoke city.
+V španski ligi pa je moj klub Barcelona. V drugem raredu smo bili z družino na njihovem stadionu, na Camp Nou.
+V mednarodnih tekmovanjih (evropsko in svetovno prvenstvo) pa podpiram Slovenijo. 
+A ker se ta zelo redko kam uvrsti, z užitkom navijam za Angleže. 
+
+
+
+
+
+
+
+

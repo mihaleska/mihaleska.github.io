@@ -1,0 +1,163 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="author" content="Miha Leskovšek" />
+    <meta name="description" content="Moje spletno mesto" />
+    <meta name="keywords" content="Miha, Leskovšek, Leska," />
+    <meta name="robots" content="index, follow" />
+    <title>Začetek</title>
+    <link href="style.css" rel="stylesheet" type="text/css" />
+  </head>
+
+  <body>
+    <main>
+      <header>
+        <img class="navigacija" src="images/triglav.png" alt="triglav" />
+      </header>
+      <nav>
+        <ul>
+          <li><a href="index.html">Začetek</a></li>
+          <li><a href="faks.html">Faks</a></li>
+          <li><a href="blog.html">Monologi</a></li>
+          <li><a href="hobiji.html">Priporočila</a></li>
+          <li><a href="kontakti.html">Kontakti</a></li>
+          <li><a href="galerija.html">Galerija</a></li>
+        </ul>
+      </nav>
+      <section>
+        <h1>DOBRODOŠLI!</h1>
+        <h2>Malce o meni</h2>
+        <p>Bogdej! Sem Miha. Me veseli. Nekateri me morda že poznate.</p>
+        <p>
+          Če pa ste od mene pričakovali bolj dodelano spletno stran, ali pa neko
+          AI-slop vibe-coded zmešnjavo, me zgleda še ne. Imam namreč
+          <i>malce</i> odpora do umetne inteligence. Kot pa od Gorenjca veleva,
+          moram ostati šparoven. Posledično sem večino CSS-a "recikliral" iz
+          časa 2. letnika srednje šole, z moje prve spletne strani. Zato
+          izgledata skorajda identično.
+        </p>
+        <p>
+          Srednjo šolo sem obiskoval na EGSŠ Radovljica, po štirih letih sem
+          leta 2024 pridobil naziv medijskega tehnika (video, kamera,
+          fotografija, grafika, gameshow kvizi ipd.). Že tretje leto pa (kar)
+          redno obiskujem Pedagoško Fakulteto v Ljubljani, kjer študiram na
+          programu Dvopredmetni učitelj, vezave Matematika - Računalništvo.
+        </p>
+        <p>
+          Verjetno me boste videli na kakšnem dogodku kot so decemberski ping
+          pong, dan števila pi, šahovska simultanka (prvi letim ven), kenguru in
+          podobni. Ali pa na hodnikih, ne vem.
+          <br />
+          No, večino časa na faksu sem na predavanjih, vajah, lahko pa na kakavu
+          v Oazi. Prav tako se zadržujem, družim, gibljem, jem, spim ter tu in
+          tam dežuram v študentskem domu C nasproti prej omenjenega faksa.
+        </p>
+
+<h2>Galerija</h2>
+
+        <div class="row">
+          <div class="column">
+            <img
+              src="images/sojenje.jpg"
+              alt="Met kovanca pred tekmo. | Foto: Matej Božek"
+              style="width: 100%"
+              onClick="Funkcija1(this);"
+            />
+          </div>
+          <div class="column">
+            <img
+              src="images/brezje.jpg"
+              alt="Na Brezjah po romanju 2026."
+              style="width: 100%"
+              onClick="Funkcija1(this);"
+            />
+          </div>
+          <div class="column">
+            <img
+              src="images/hribi.jpg"
+              alt="V hribih."
+              style="width: 100%"
+              onClick="Funkcija1(this);"
+            />
+          </div>
+          <div class="column">
+            <img
+              src="images/zastave.JPG"
+              alt="V Planici je vedno lepo."
+              style="width: 100%"
+              onClick="Funkcija1(this);"
+            />
+          </div>
+          <div class="column">
+            <img
+              src="images/sah.jpeg"
+              alt="Simultanka. Jaz sem ta na levi. | Foto: Tadej Starčič"
+              style="width: 100%"
+              onClick="Funkcija1(this);"
+            />
+          </div>
+        </div>
+        <div class="container">
+          <span
+            onclick="this.parentElement.style.display = 'none'"
+            class="closebtn"
+            >&times;</span
+          >
+          <img id="expandedImg" style="width: 100%" alt="" />
+          <div id="imgtext"></div>
+        </div>
+        <script>
+          function Funkcija1(imgs) {
+            var expandImg = document.getElementById("expandedImg");
+            var imgText = document.getElementById("imgtext");
+            expandImg.src = imgs.src;
+            imgText.innerHTML = imgs.alt;
+            expandImg.parentElement.style.display = "block";
+          }
+        </script>
+
+        <p>
+          V prostem času zelo rad hodim naokoli ali pa spim. Seveda to ni
+          zanimivo za bilokaterega sogovornika (nekoč morda sogovornico), zato
+          je lepo imeti tudi kak drug konjiček. Poleg zgoraj omenjenih, užitek
+          najdem tudi v sojenju nogometa, pisanju lepih LaTeX dokumentov,
+          fotografiji, komentiranju, smučarskih skokih, občasnem urejanju
+          videov, prenašanju in poslušanju glasbe na mp3 in CD, udeležbi pri
+          sredinih študentskih mašah, reševanju križank, in še v marsičem.
+        </p>
+
+        
+
+        <h2>Zakaj ta stran?</h2>
+        <p>
+          Iskreno, bilo mi je dolgčas med počitnicami 2026 (naredil vse izpite,
+          lp). Odločil sem se spraviti skupaj nekaj, kamor bom lahko v
+          prihodnosti nalagal kakšne zapiske, naloge (prepisane v LaTeX, če se
+          mi bo dalo), projekte, zanimive pripetljaje, kakšne misli, dobro
+          glasbo, citate kolegov ali profesorjev in podobno. Prav tako bi bilo
+          lepo, da se malo bolj spoznam s hostingom spletne strani (žalostno, da
+          sem, kar se tega tiče bos, a ni še prepozno?) in githubom nasploh,
+          čeprav smo se s tem že nekoliko ubadali v 1. letniku pri UPO.
+        </p>
+        <p>
+          Ko sem to spletno stran (oziroma njen CSS) delal, v 2022. letu našega
+          Gospoda o odzivnosti pač... nisem razmišljal. Upajmo, da bo zasilno
+          delalo, če bom kaj uredil glede tega. Kako dela na tablici ali
+          telefonu, ne vem. Spletna stran je primarno namenjena branju na
+          računalniku. <br />
+        </p>
+        <!--Galerija 5 slik-->
+      </section>
+
+      <footer>
+        <center>
+          Kdor se s tujim jezikom pači, z domačim berači.
+          <hr>
+          &copy; Miha Leskovšek | <a href="mailto:miha.leskovsek2@gmail.com" target="_blank"><img src="thumbs/mail.png" alt="slika" style="width: 1em"></a> <a href="https://www.instagram.com/miha.leska/" target="_blank"><img src="thumbs/ig.png" alt="slika" style="width: 1em"> <a href="https://x.com/L35ka" target="_blank"><img src="thumbs/x.png" alt="slika" style="width: 1em">
+        </center>
+        <!--  -->
+      </footer>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,292 @@
+@charset "utf-8";
+@import url('https://fonts.googleapis.com/css2?family=Acme&family=Montserrat:ital,wght@0,400;0,700;1,400;1,700&family=Patrick+Hand&display=swap');
+
+main {
+  width: 1280px;
+  margin: 0 auto;
+}
+
+body {
+  font-family: 'Montserrat', 'sans-serif';
+  background-color: #FFBB5D;
+  color: #0C1562;
+  background-image: url("thumbs/acacia_ozadje.png");
+  background-repeat: repeat;
+  /*background-attachment: fixed;*/
+  background-size: 128px;
+  min-height: 600px;
+}
+
+footer {
+  background-color: #f5eaf0;
+  border-top: 4px solid #E86500;
+  padding: 8px 32px;
+  width: 1280px;
+  font-size: 1.1rem;
+  margin: 0 auto;
+}
+
+h1 {
+  font-family: 'Montserrat', 'sans-serif';
+  font-weight: 900;
+  font-style: italic;
+  text-align: center;
+  font-size: 2rem;
+  letter-spacing: 1px;
+  border-bottom: 5px solid #0080ff;
+}
+
+h2 {
+  text-align: center;
+}
+
+p, .dropdown-content p {
+  font-size: 1.6rem;
+  text-align: justify;
+  line-height: 1.1;
+  color: #060B37;
+  font-weight: 450;
+}
+
+header {
+  height: 200px;
+  background-image: url("images/triglav_ozadje_2.png");
+  background-position: center;
+  position: relative;
+  width: 100%;
+}
+
+nav {
+  width: 100%;
+  background: rgba(82 45 82 1);
+  padding: 15px 0;
+  /*border-top: 8px solid #7c8adb;
+  border-bottom: 8px solid #7c8adb;*/
+  top: 0px;
+  bottom: 0;
+  position: sticky;
+  margin: 0 auto;
+  z-index: 999;
+}
+
+nav ul {
+  list-style-type: none;
+  margin: 0px;
+  padding: 0px;
+  text-align: center;
+}
+
+nav li {
+  display: inline;
+}
+
+nav a {
+  text-decoration: inherit;
+  color: #168F2C;
+  font-family: 'Patrick Hand', 'cursive';
+  font-weight: bold;
+  font-size: 1.3rem;
+  padding: 5px 20px;
+  width: 100%;
+  background-color: #E9E3FF;
+  border-radius: 20px;
+}
+
+nav a:hover {
+  background-color: #FFF;
+  color: lime;
+}
+
+figure {
+  text-align: center;
+  margin: 0 auto;
+  display: block;
+}
+
+figure img {
+  max-width: 70%;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  padding: 10px;
+}
+
+figcaption {
+  padding: 5px;
+  margin: 5px 0 20px 0;
+  font-style: italic;
+  font-size: 0.8rem;
+}
+
+section {
+  padding: 20px;
+  min-height: 600px;
+  background-color: rgba(255, 236, 220, 0.70);
+  /*box-shadow: 0 15px 25px black;*/
+
+}
+
+a {
+  text-align: justify;
+  line-height: 1.1;
+  color: #060B37;
+  font-weight: 450;
+}
+
+/*Slika v navigaciji (triglav)*/
+.navigacija {
+  margin: 0 auto;
+  height: 200px;
+  width: 100%;
+  display: block;
+}
+
+/*ODZIVAJOČA SE GALERIJA*/
+* {
+  box-sizing: border-box;
+}
+
+/* Mreža: štirje enaki stolpci, ki plavajo drug poleg drugega */
+.column {
+  float: left;
+  width: 20%;
+  padding: 10px;
+}
+
+/* Oblikuovanje slik znotraj mreže */
+.column img {
+  opacity: 0.8;
+  cursor: pointer;
+}
+
+/*Slika v mreži, ko gre čez njo miška*/
+.column img:hover {
+  opacity: 1;
+}
+
+.row {
+  margin: 0 auto;
+  display: block;
+}
+
+/* Počistiti plavajoče elemente po stolpcih */
+.row:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+/* Prostor za razširitev slike (pozicioniranje je potrebno za pozicioniranje gumba za zapiranje in besedila) */
+.container {
+  position: relative;
+  display: none;
+  width: 70%;
+  margin: 0 auto;
+}
+
+/* Razširjeno besedilo slike */
+#imgtext {
+  position: absolute;
+  bottom: 15px;
+  left: 15px;
+  color: white;
+  font-size: 20px;
+  text-shadow: 5px 5px 3px light-gray;
+}
+
+/* Gumb za zapiranje znotraj slike */
+.closebtn {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  color: white;
+  font-size: 35px;
+  cursor: pointer
+}
+
+/*HOVER DROPDOWN MENI*/
+.dropdown {
+  display: block;
+  margin: 0 auto;
+}
+
+.dropdown-content {
+  display: none;
+  background-color: #f9f9f9;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+  padding: 12px;
+  z-index: 1;
+  width: 420px;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+/* SLIDESHOW V GALERIJI */
+/* Vsebina slideshowa */
+.slideshow-container {
+  max-width: 60%;
+  position: relative;
+  margin: auto;
+  box-shadow: 0px 10px 5px 5px #a4a4a4;
+}
+
+/* Privzeto : Skrij slike */
+.mySlides {
+  display: none;
+}
+
+/* Podnapisi */
+.text {
+  color: #f2f2f2;
+  font-size: 15px;
+  padding: 8px 12px;
+  position: absolute;
+  bottom: 8px;
+  width: 100%;
+  text-align: center;
+  text-shadow: 1px 1px 4px #000;
+}
+
+/* Tekst števil (1/20, 2/20 itd.) */
+.numbertext {
+  color: #fff;
+  font-size: 12px;
+  padding: 8px 12px;
+  position: absolute;
+  top: 0;
+  text-shadow: 1px 1px 4px #000;
+}
+
+/* Animacija bledenja */
+.fade {
+  animation-name: fade;
+  animation-duration: 1.5s;
+}
+
+/*Sliko iz prozorne spremeni v neprozorno*/
+@keyframes fade {
+  from {
+    opacity: .4
+  }
+
+  to {
+    opacity: 1
+  }
+}
+
+/*Gumbi za družabna omrežja*/
+#social {
+  margin: 0 auto;
+  width: 310px;
+  display: block;
+}
+
+/*slika v galeriji*/
+.galerija {
+  margin: 0 auto;
+  display: block;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
