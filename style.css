@@ -104,17 +104,19 @@ nav a:hover {
   gap: 8px;
 }
 
-.tekst {
-  grid-column: span 2 / span 2;
+.tekst-na-levi {
+  grid-area: 1 / 1 / 2 / 3;;
+}
+.tekst-na-desni{
+  grid-area: 1 / 2 / 2 / 4;
 }
 
 .fotka-desna {
-  grid-column-start: 3;
+  grid-area: 1 / 3 / 2 / 4;
 }
 
 .fotka-leva {
-  grid-column-start: 1;
-  grid-row-start: 1;
+  grid-area: 1 / 1 / 2 / 2;
 }
 
 .fotka img figure {
