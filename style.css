@@ -97,7 +97,27 @@ nav a:hover {
   color: lime;
 }
 
-figure {
+.clanek {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(1, 1fr);
+  gap: 8px;
+}
+
+.tekst {
+  grid-column: span 2 / span 2;
+}
+
+.fotka-desna {
+  grid-column-start: 3;
+}
+
+.fotka-leva {
+  grid-column-start: 1;
+  grid-row-start: 1;
+}
+
+.fotka img figure {
   text-align: center;
   margin: 0 auto;
   display: block;
@@ -107,7 +127,7 @@ figure img {
   max-width: 70%;
   margin-top: 10px;
   margin-bottom: 10px;
-  padding: 10px;
+  /*padding: 10px;*/
 }
 
 figcaption {
